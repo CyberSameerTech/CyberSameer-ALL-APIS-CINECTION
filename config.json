@@ -1,40 +1,4 @@
 {
-  "panelName": "CyberSameer Admin Panel",
   "baseUrl": "https://cybersameer-adminpanel-v1-qtdm.onrender.com",
-  "repoUrl": "https://github.com/CyberSameerTech/CyberSameer-ALL-APIS-CINECTION",
-  "adminPanelRepo": "https://github.com/CyberSameerTech/CyberSameer-AdminPanel-V1",
-  "version": "1.0.0",
-  "updatedAt": "2026-11-30",
-  "endpoints": {
-    "health": "/api/v1/health",
-    "verify": "/api/v1/verify",
-    "appConfig": "/api/v1/app-config/{packageName}",
-    "downloadApk": "/api/v1/download-apk/{appId}",
-    "androidProject": "/api/v1/download-android-project/{appId}",
-    "clientDbConfig": "/api/v1/client-db/{slug}/config.json",
-    "clientDbData": "/api/v1/client-db/{slug}/data",
-    "theme": "/api/admin/theme"
-  },
-  "apps": {
-    "connect": true,
-    "verifyMethod": "POST",
-    "verifyBody": ["licenseKey", "packageName", "deviceId"],
-    "configMethod": "GET"
-  },
-  "websites": {
-    "connect": true,
-    "note": "Use baseUrl + client-db or bridge endpoints for web deploys"
-  },
-  "bots": {
-    "connect": true,
-    "note": "Use client-db slug connectors (.py / .js) from All DB Hub"
-  },
-  "headers": {
-    "Content-Type": "application/json",
-    "User-Agent": "CyberSameer-Client/1.0"
-  },
-  "example": {
-    "verifyUrl": "https://cybersameer-adminpanel-v1-qtdm.onrender.com/api/v1/verify",
-    "appConfigUrl": "https://cybersameer-adminpanel-v1-qtdm.onrender.com/api/v1/app-config/com.cybersameer.app.store"
-  }
+  "repoUrl": "https://github.com/CyberSameerTech/CyberSameer-ALL-APIS-CINECTION"
 }
